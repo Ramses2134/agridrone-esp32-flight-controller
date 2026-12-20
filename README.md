@@ -4,7 +4,7 @@ A self-built agricultural quadcopter with its own flight-control firmware on an 
 
 ![3D-printed AgriDrone frame](docs/frame.jpg)
 
-**Demo:** [bench test controlled from the phone app over Bluetooth (video)](docs/agridrone_bench_test.mp4) · [project poster (PDF)](docs/AgriDrone_poster.pdf)
+**Demo:** [bench test controlled from the Arduino Bluetooth Controller phone app (video)](docs/agridrone_bench_test.mp4) · [project poster (PDF)](docs/AgriDrone_poster.pdf)
 
 [![Bench test](docs/bench_test_thumbnail.jpg)](docs/agridrone_bench_test.mp4)
 
@@ -112,6 +112,8 @@ Starting gains are typical for a 450-class quad with 1045 propellers. Tune over 
 4. Adjust `ANGLE_P` for how firmly it self-levels, and `Y_P` / `Y_I` for yaw hold.
 
 ## Bluetooth commands (device "ESP32_Drone")
+
+The drone is flown from an Android phone with the **Arduino Bluetooth Controller** app (gamepad mode): pair with "ESP32_Drone", then the joysticks and buttons send the text commands below. v2 keeps the exact command format of v1, so the same app setup works with both versions.
 
 | Command | Action |
 | --- | --- |
